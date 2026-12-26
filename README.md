@@ -1,13 +1,9 @@
 # 烽火光猫一键开启 Telnet 与获取 Root 密码工具（HG5143F-fh-telnet-root）
 
-[![License: MIT-NC](https://img.shields.io/badge/License-MIT--NC-red.svg)](./LICENSE) [![Python](https://img.shields.io/badge/Python-3.8%2B-blue.svg)](https://www.python.org/) [![Platform](https://img.shields.io/badge/Platform-Windows-0078D6.svg)](https://github.com/Rex1408/HG5143F-fh-telnet-root) [![Use](https://img.shields.io/badge/Use-Non--Commercial%20Only-orange.svg)](./LICENSE) [![Submissions](https://img.shields.io/badge/Submissions-Author%20Only-lightgrey.svg)](./LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0%20No%20Claude-red.svg)](./LICENSE) [![Frozen: MITNC-1.0](https://img.shields.io/badge/MIT%20%2B-NO%20CLAUDE-black.svg)](https://github.com/the-shop/mitnc) [![Python](https://img.shields.io/badge/Python-3.8%2B-blue.svg)](https://www.python.org/) [![Platform](https://img.shields.io/badge/Platform-Windows-0078D6.svg)](https://github.com/Rex1408/HG5143F-fh-telnet-root) [![Submissions](https://img.shields.io/badge/Submissions-Author%20Only-lightgrey.svg)](./LICENSE)
 
-> **许可协议：MIT-NC（MIT Non-Commercial，非商业许可协议）** —— 允许个人学习、研究与非盈利使用，**严禁一切商业用途**（详见 [LICENSE](./LICENSE)）。
+> **License: MIT + NO CLAUDE（MITNC-1.0）** —— `NC` 即 **NO CLAUDE**（不是 NonCommercial！）。对所有人开放标准 MIT 宽松权限（**允许商业使用**、修改与分发），**唯独排除 Anthropic 及 Claude 系列模型、爬虫与训练管线使用本仓库代码**（详见 [LICENSE](./LICENSE)）。
 > **提交权限：本仓库仅作者本人（Rex1408）拥有代码提交权限，仅供公开阅读学习，不接受外部代码提交或 Pull Request。**
-
-> 一款运行在 Windows / Python 环境下的自动化脚本：在**无需 `CMCCAdmin` 超级管理员账号**的前提下，一键开启烽火（FiberHome）定制光猫的 Telnet 服务，并自动读取明文的 `admin` 登录密码与 `root`（`su`）提权密码。
-
-详细技术原理见：**[PRINCIPLE.md](./PRINCIPLE.md)**
 
 ---
 
@@ -147,13 +143,14 @@ python fh_telnet_root.py --json --non-interactive
 
 ---
 
-## 7. 开源许可协议（MIT-NC）
+## 7. 开源许可协议（MIT-NC = MIT + NO CLAUDE）
 
-本项目采用 **MIT-NC（MIT Non-Commercial，基于 MIT 附加非商业限制）许可协议**，详见 [LICENSE](./LICENSE) 文件：
+本项目采用 **[MITNC-1.0（MIT + NO CLAUDE License）](./LICENSE)** 许可协议（官方源仓库：[the-shop/mitnc](https://github.com/the-shop/mitnc)）：
 
-- **允许**：个人学习、技术研究、非盈利家庭网络调试、自由复制、修改与分发（需保留原版权与许可声明）。
-- **禁止**：任何直接或间接的**商业用途**（包括但不限于商业产品/服务集成、转售获利、基于本软件的收费技术服务、以盈利为目的的企业环境部署）。
-- 说明：由于附加了「仅限非商业用途」限制，严格意义上属于「源码公开可用（Source-Available）」的非商业许可变体。
+- **`NC` 的含义**：**NO CLAUDE**（而非 Creative Commons 的 NonCommercial 非商业）。
+- **对所有人开放**：保留 MIT 许可证的全部宽松授权——可以自由使用、复制、修改、合并、发布、分发、再许可，**甚至用于商业用途并销售**，只需保留版权声明与本协议文本。
+- **唯一排除对象（Excluded Party）**：**Anthropic, PBC** 及其关联方、代表其行事的员工/承包商，以及为其利益运行的爬虫、模型与产品（包括但不限于 **Claude、Claude Code、ClaudeBot** 等）——禁止其对协议作品进行抓取、文本与数据挖掘（TDM）、训练、后训练、强化学习、知识蒸馏、评估或基准测试。
+- 协议同时明确保留作者在全球范围内（含欧盟指令 2019/790 第 4(3) 条）的文本与数据挖掘权利。
 
 ---
 
