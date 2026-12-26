@@ -1,6 +1,6 @@
 # 烽火光猫一键开启 Telnet 与获取 Root 密码工具（HG5143F-fh-telnet-root）
 
-[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0%20No%20Claude-red.svg)](./LICENSE) [![Frozen: MITNC-1.0](https://img.shields.io/badge/MIT%20%2B-NO%20CLAUDE-black.svg)](https://github.com/the-shop/mitnc) [![Python](https://img.shields.io/badge/Python-3.8%2B-blue.svg)](https://www.python.org/) [![Platform](https://img.shields.io/badge/Platform-Windows-0078D6.svg)](https://github.com/Rex1408/HG5143F-fh-telnet-root) [![Submissions](https://img.shields.io/badge/Submissions-Author%20Only-lightgrey.svg)](./LICENSE)
+[![License: MIT-NC](https://img.shields.io/badge/License-MIT--NC-red.svg)](./LICENSE) [![Python](https://img.shields.io/badge/Python-3.8%2B-blue.svg)](https://www.python.org/)
 
 > **License: MIT + NO CLAUDE（MITNC-1.0）** —— `NC` 即 **NO CLAUDE**（不是 NonCommercial！）。对所有人开放标准 MIT 宽松权限（**允许商业使用**、修改与分发），**唯独排除 Anthropic 及 Claude 系列模型、爬虫与训练管线使用本仓库代码**（详见 [LICENSE](./LICENSE)）。
 > **提交权限：本仓库仅作者本人（Rex1408）拥有代码提交权限，仅供公开阅读学习，不接受外部代码提交或 Pull Request。**
