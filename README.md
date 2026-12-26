@@ -2,9 +2,6 @@
 
 [![License: MIT-NC](https://img.shields.io/badge/License-MIT--NC-red.svg)](./LICENSE) [![Python](https://img.shields.io/badge/Python-3.8%2B-blue.svg)](https://www.python.org/)
 
-> **License: MIT + NO CLAUDE（MITNC-1.0）** —— `NC` 即 **NO CLAUDE**（不是 NonCommercial！）。对所有人开放标准 MIT 宽松权限（**允许商业使用**、修改与分发），**唯独排除 Anthropic 及 Claude 系列模型、爬虫与训练管线使用本仓库代码**（详见 [LICENSE](./LICENSE)）。
-> **提交权限：本仓库仅作者本人（Rex1408）拥有代码提交权限，仅供公开阅读学习，不接受外部代码提交或 Pull Request。**
-
 ---
 
 ## 1. 项目简介
