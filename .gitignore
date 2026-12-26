@@ -1,0 +1,20 @@
+# Python 缓存与虚拟环境
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 工具自动安装的本地依赖目录
+.fh_deps/
+
+# 防止泄露本机生成的光猫真实密码文件
+telnet_root密码.txt
+telnet_root*.txt
+*密码*.txt
+
+# 编辑器与系统文件
+.idea/
+.vscode/
+Thumbs.db
+.DS_Store
