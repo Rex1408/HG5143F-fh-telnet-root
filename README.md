@@ -1,5 +1,10 @@
 # 烽火光猫一键开启 Telnet 与获取 Root 密码工具（HG5143F-fh-telnet-root）
 
+[![License: MIT-NC](https://img.shields.io/badge/License-MIT--NC-red.svg)](./LICENSE) [![Python](https://img.shields.io/badge/Python-3.8%2B-blue.svg)](https://www.python.org/) [![Platform](https://img.shields.io/badge/Platform-Windows-0078D6.svg)](https://github.com/Rex1408/HG5143F-fh-telnet-root) [![Use](https://img.shields.io/badge/Use-Non--Commercial%20Only-orange.svg)](./LICENSE) [![Submissions](https://img.shields.io/badge/Submissions-Author%20Only-lightgrey.svg)](./LICENSE)
+
+> **许可协议：MIT-NC（MIT Non-Commercial，非商业许可协议）** —— 允许个人学习、研究与非盈利使用，**严禁一切商业用途**（详见 [LICENSE](./LICENSE)）。
+> **提交权限：本仓库仅作者本人（Rex1408）拥有代码提交权限，仅供公开阅读学习，不接受外部代码提交或 Pull Request。**
+
 > 一款运行在 Windows / Python 环境下的自动化脚本：在**无需 `CMCCAdmin` 超级管理员账号**的前提下，一键开启烽火（FiberHome）定制光猫的 Telnet 服务，并自动读取明文的 `admin` 登录密码与 `root`（`su`）提权密码。
 
 详细技术原理见：**[PRINCIPLE.md](./PRINCIPLE.md)**
